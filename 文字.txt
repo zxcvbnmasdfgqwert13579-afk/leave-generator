@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>請假理由生成器</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>請假理由生成器</h1>
+
+  <div class="controls">
+    <label for="reason">場合：</label>
+    <select id="reason">
+      <option value="上班">上班</option>
+      <option value="上課">上課</option>
+      <option value="開會">開會</option>
+      <option value="婚禮">婚禮</option>
+      <option value="喪事">喪事</option>
+      <option value="旅遊">旅遊</option>
+    </select>
+
+    <label for="tone">語氣：</label>
+    <select id="tone">
+      <option value="搞笑">搞笑</option>
+      <option value="誇張幽默">誇張幽默</option>
+      <option value="輕鬆日常">輕鬆日常</option>
+      <option value="打卡風格">打卡風格</option>
+      <option value="超短精簡">超短精簡</option>
+    </select>
+
+    <button id="generateBtn">生成理由</button>
+  </div>
+
+  <div id="result"></div>
+
+  <canvas id="canvas"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
